@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Paper Cup Workflow</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🧃 Paper Cup Workflow — Demo</h1>
+  </header>
+
+  <section class="grid">
+    <div class="card">
+      <h2>➕ New Order</h2>
+      <form id="orderForm">
+        <label>SO Number <input name="so_number" required /></label>
+        <label>Client <input name="client_name" /></label>
+        <label>Product <input name="product_name" required /></label>
+        <label>Quantity <input type="number" name="quantity" required min="1" /></label>
+        <label>Order Date <input type="date" name="order_date" /></label>
+        <button type="submit">Create</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>📋 Orders</h2>
+      <table id="ordersTbl">
+        <thead>
+          <tr><th>ID</th><th>SO</th><th>Product</th><th>Qty</th><th>Current Stage</th><th>Actions</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🧭 Order Stages</h2>
+    <div id="stages"></div>
+  </section>
+
+  <section class="card">
+    <h2>📝 Logs</h2>
+    <table id="logsTbl">
+      <thead><tr><th>Time</th><th>Stage</th><th>Action</th><th>Result</th><th>User</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <small>Prototype for local testing — extend as needed.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
